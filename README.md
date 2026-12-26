@@ -1131,3 +1131,7 @@ own after the environment's deployables: first the one named `system`, the syste
 system (infrastructure and pipeline)", then the others (such as the dashboard). The last failover test of the system
 (`failover`: environment, when, the seconds until the standby answered) is a line above the events.
 
+
+## Commit authorship
+
+Copyright law requires a human author, so commit authorship records the person who made the commit. Install the hooks with `pre-commit install`.
